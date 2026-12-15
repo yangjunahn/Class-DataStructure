@@ -17,3 +17,5 @@
 | 6 | 3/18 | 큐와 덱 | [DS/queue](DS/queue) |
 | 7 | 3/23 | 리스트: 배열 리스트와 연결 리스트 | [DS/list](DS/list) |
 | 8 | 3/25 | 원형·양방향 연결 리스트, 연결된 스택과 큐 | [DS/list](DS/list) |
+| 9 | 3/30 | 우선순위 큐, 트리 용어, 힙의 정의 | [DS/heap](DS/heap) |
+| 10 | 4/1 | 힙: 삽입, 삭제, buildHeap, 힙 정렬 | [DS/heap](DS/heap) |
