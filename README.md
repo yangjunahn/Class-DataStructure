@@ -27,3 +27,5 @@
 | 16 | 4/22 | 중간고사 (1–14회) |  |
 | 17 | 4/27 | B-트리 | [DS/BTree](DS/BTree) |
 | 18 | 4/29 | 해싱: 해시 테이블, 해시 함수 | [DS/hashTable](DS/hashTable) |
+| 19 | 5/4 | 충돌 해결: 체이닝, 개방 주소 방법 | [DS/hashTable](DS/hashTable) |
+| 20 | 5/6 | 적재율과 성능, 외장 해싱 | [DS/hashTable](DS/hashTable) |
