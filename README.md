@@ -16,3 +16,5 @@
 | 4 | 3/11 | 실행 시간 측정 | [PDF](lectures/DS2027-04-Measurement.pdf) | [DS/complexity](DS/complexity) |
 | 5 | 3/16 | 스택 | [PDF](lectures/DS2027-05-Stack.pdf) | [DS/stack](DS/stack) |
 | 6 | 3/18 | 큐와 덱 | [PDF](lectures/DS2027-06-Queue.pdf) | [DS/queue](DS/queue) |
+| 7 | 3/23 | 리스트: 배열 리스트와 연결 리스트 | [PDF](lectures/DS2027-07-List.pdf) | [DS/list](DS/list) |
+| 8 | 3/25 | 원형·양방향 연결 리스트, 연결된 스택과 큐 | [PDF](lectures/DS2027-08-LinkedList.pdf) | [DS/list](DS/list) |
