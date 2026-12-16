@@ -1,10 +1,10 @@
-from radixkSort import *
+from radixSort import *
 
 def main():
-    print("Quicksort test")
+    print("Radix sort test")
     A = [3, 8, 2, 4, 8, 77, 1, 2, 0, 5, 56, 28]
     print("A[]:       ", A)
-    quickSort(A, 0, len(A)-1)
+    radixSort(A)
     print("Sorted A[]:", A)
 
 if __name__ == "__main__":
