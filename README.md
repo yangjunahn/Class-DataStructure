@@ -29,3 +29,5 @@
 | 18 | 4/29 | 해싱: 해시 테이블, 해시 함수 | [DS/hashTable](DS/hashTable) |
 | 19 | 5/4 | 충돌 해결: 체이닝, 개방 주소 방법 | [DS/hashTable](DS/hashTable) |
 | 20 | 5/6 | 적재율과 성능, 외장 해싱 | [DS/hashTable](DS/hashTable) |
+| 21 | 5/11 | 그래프: 용어와 표현(인접 행렬, 인접 리스트) | [DS/graph](DS/graph) |
+| 22 | 5/13 | 그래프 순회: BFS, DFS, 연결 요소 | [DS/graph](DS/graph) |
