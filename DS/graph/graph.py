@@ -78,3 +78,11 @@ def degree(g, u):
 
 def inDegree(g, v):
     return sum(1 for u in range(g.n) if g.hasEdge(u, v))
+
+
+def edgesFrom(g, u):
+    return [(v, g.weight(u, v)) for v in g.neighbors(u)]
+
+
+def allEdges(g):
+    return [(u, v, w) for u in range(g.n) for v, w in edgesFrom(g, u) if g.directed or u < v]

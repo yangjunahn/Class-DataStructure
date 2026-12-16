@@ -31,3 +31,5 @@
 | 20 | 5/6 | 적재율과 성능, 외장 해싱 | [DS/hashTable](DS/hashTable) |
 | 21 | 5/11 | 그래프: 용어와 표현(인접 행렬, 인접 리스트) | [DS/graph](DS/graph) |
 | 22 | 5/13 | 그래프 순회: BFS, DFS, 연결 요소 | [DS/graph](DS/graph) |
+| 23 | 5/18 | 신장 트리, 최소 신장 트리(프림, 크루스칼) | [DS/graph](DS/graph) |
+| 24 | 5/20 | 위상 정렬, 최단 경로(다익스트라, 벨만-포드) | [DS/graph](DS/graph) |
